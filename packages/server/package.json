@@ -6,8 +6,8 @@
   "dependencies": {
     "@sap/cds": "^4.2.3",
     "express": "*",
-    "passport": "^0.4.1",
-    "sqlite3": "^5.0.0"
+    "passport": "^0.6.0",
+    "sqlite3": "^5.1.5"
   },
   "scripts": {
     "cds:build": "cds build",
